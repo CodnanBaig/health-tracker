@@ -1,0 +1,79 @@
+{
+  "name": "fitmind",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "start": "expo start --clear",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "web": "expo start --web",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "test": "jest",
+    "e2e:build:ios": "detox build --configuration ios.sim.release",
+    "e2e:test:ios": "detox test --configuration ios.sim.release -w 1",
+    "functions:serve": "cd functions && npm run serve",
+    "functions:deploy": "cd functions && npm run deploy"
+  },
+  "dependencies": {
+    "@expo/metro-config": "~0.18.0",
+    "@hookform/resolvers": "^3.6.0",
+    "@react-native-async-storage/async-storage": "^1.23.1",
+    "@react-native-community/netinfo": "^11.3.1",
+    "@react-navigation/native": "^7.0.0",
+    "@react-navigation/native-stack": "^7.0.0",
+    "expo": "^53.0.0",
+    "expo-background-fetch": "^12.0.0",
+    "expo-constants": "^16.0.0",
+    "expo-dev-client": "^5.2.4",
+    "expo-dev-launcher": "^5.1.16",
+    "expo-dev-menu": "^6.1.14",
+    "expo-notifications": "^0.28.0",
+    "expo-task-manager": "^11.0.0",
+    "firebase": "^10.12.3",
+    "immer": "^10.1.1",
+    "metro": "^0.80.0",
+    "react": "18.2.0",
+    "react-hook-form": "^7.52.1",
+    "react-native": "^0.81.0",
+    "react-native-paper": "^5.12.5",
+    "react-native-safe-area-context": "^5.6.1",
+    "react-native-screens": "^4.6.0",
+    "react-native-svg": "^15.2.0",
+    "react-native-vector-icons": "^10.1.0",
+    "victory-native": "^36.8.4",
+    "zod": "^3.23.8",
+    "zustand": "^4.5.2"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.25.2",
+    "@testing-library/jest-native": "^5.4.3",
+    "@testing-library/react-native": "^12.5.1",
+    "@types/jest": "^29.5.12",
+    "@types/react": "^18.2.66",
+    "@types/react-native": "^0.73.0",
+    "babel-jest": "^29.7.0",
+    "detox": "^20.16.0",
+    "eslint": "^8.57.0",
+    "eslint-config-prettier": "^9.1.0",
+    "jest": "^29.7.0",
+    "jest-expo": "^53.0.0",
+    "prettier": "^3.2.5",
+    "react-test-renderer": "18.2.0",
+    "typescript": "^5.4.5"
+  },
+  "jest": {
+    "preset": "jest-expo",
+    "setupFilesAfterEnv": [
+      "@testing-library/jest-native/extend-expect"
+    ],
+    "transformIgnorePatterns": [
+      "node_modules/(?!(victory-|react-native|@react-native|react-clone-referenced-element|react-native-vector-icons|react-native-svg|@react-navigation)/)"
+    ]
+  },
+  "resolutions": {
+    "@expo/metro-config": "~0.18.0"
+  },
+  "packageManager": "yarn@1.22.22+sha512.a6b2f7906b721bba3d67d4aff083df04dad64c399707841b7acf00f6b133b7ac24255f2652fa22ae3534329dc6180534e98d17432037ff6fd140556e2bb3137e"
+}
